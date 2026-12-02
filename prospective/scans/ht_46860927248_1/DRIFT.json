@@ -1,0 +1,78 @@
+{
+  "generated_ms": 1796210211489,
+  "rows": 182,
+  "minimum_rows_for_drift_call": 200,
+  "score10_quantiles": {
+    "0.1": 0.06109010049102022,
+    "0.25": 0.10424017662949571,
+    "0.5": 0.11856145149365863,
+    "0.75": 0.21021329688025117,
+    "0.9": 0.49008221941806074,
+    "0.95": 0.8069657252229352,
+    "0.99": 0.8665354287130885
+  },
+  "frozen_threshold_occupancy": {
+    "0.95": {
+      "threshold": 0.8072107976094448,
+      "n": 182,
+      "hits": 10,
+      "rate": 0.054945054945054944,
+      "expected_rate": 0.05,
+      "z_vs_training_quantile": 0.30609766073314587
+    },
+    "0.99": {
+      "threshold": 0.8678932396379199,
+      "n": 182,
+      "hits": 1,
+      "rate": 0.005494505494505495,
+      "expected_rate": 0.01,
+      "z_vs_training_quantile": -0.6108865468991547
+    },
+    "0.995": {
+      "threshold": 0.8711575737756854,
+      "n": 182,
+      "hits": 0,
+      "rate": 0.0,
+      "expected_rate": 0.005,
+      "z_vs_training_quantile": -0.956333030027515
+    },
+    "0.999": {
+      "threshold": 0.8754860268135511,
+      "n": 182,
+      "hits": 0,
+      "rate": 0.0,
+      "expected_rate": 0.001,
+      "z_vs_training_quantile": -0.4268280475580092
+    }
+  },
+  "unexpected_feature_missingness": {},
+  "structural_feature_missingness": {
+    "last_trade_gap_sec": {
+      "count": 38,
+      "rate": 0.2087912087912088,
+      "reason": "no_human_trades_at_action_time"
+    },
+    "first_price_sol": {
+      "count": 38,
+      "rate": 0.2087912087912088,
+      "reason": "no_human_trades_at_action_time"
+    },
+    "entry_price_sol": {
+      "count": 38,
+      "rate": 0.2087912087912088,
+      "reason": "no_human_trades_at_action_time"
+    },
+    "price_return": {
+      "count": 38,
+      "rate": 0.2087912087912088,
+      "reason": "no_human_trades_at_action_time"
+    },
+    "price_range_ratio": {
+      "count": 38,
+      "rate": 0.2087912087912088,
+      "reason": "no_human_trades_at_action_time"
+    }
+  },
+  "status": "INSUFFICIENT_SAMPLE",
+  "guard": "Diagnostic only. Structural missingness from zero-human-trade launches is not pipeline drift; status cannot retrain the model or change frozen thresholds."
+}
