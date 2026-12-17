@@ -1,0 +1,26 @@
+{
+  "scanner_version": "stream_ht_v1",
+  "action_tape_version": "action_tape_ht_v2",
+  "started_ms": 1797551125532,
+  "ended_ms": 1797551339357,
+  "collect_s_requested": 3000,
+  "launches": 36,
+  "scored": 36,
+  "errors": [
+    "ConnectionClosedError:no close frame received or sent"
+  ],
+  "decisions": {
+    "REJECT": 27,
+    "PAPER_PRIORITY": 1,
+    "WATCH": 5,
+    "PAPER_CANDIDATE": 3
+  },
+  "median_action_latency_ms": 8,
+  "max_action_latency_ms": 27,
+  "stream_stats": {
+    "log_envelopes": 24819,
+    "pump_events": 24902,
+    "matched_events": 2984
+  },
+  "guard": "All launches are scored; only a predeclared subset is RPC-audited later."
+}
