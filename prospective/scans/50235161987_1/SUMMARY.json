@@ -1,0 +1,24 @@
+{
+  "started_ms": 1797573036262,
+  "ended_ms": 1797573159057,
+  "scanner_version": "stream_v4",
+  "launches": 6,
+  "launch_errors": [],
+  "valid_mints": 6,
+  "invalid_mints": 0,
+  "decisions": {
+    "REJECT": 2,
+    "PAPER_PRIORITY": 1,
+    "WATCH": 3
+  },
+  "direct_log_stats": {
+    "envelopes": 11234,
+    "events": 11258
+  },
+  "median_action_latency_ms": 11,
+  "max_action_latency_ms": 32,
+  "median_abs_audit_10x_score_delta": 0.0022772035926057477,
+  "audit_decision_changes": 1,
+  "direct_signature_fraction": 1.0,
+  "guard": "Action-time decisions are immutable. Audit status is outcome-independent data-quality evidence recorded later."
+}
