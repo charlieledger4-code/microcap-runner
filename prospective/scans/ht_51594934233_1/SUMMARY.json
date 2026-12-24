@@ -1,0 +1,24 @@
+{
+  "scanner_version": "stream_ht_v1",
+  "action_tape_version": "action_tape_ht_v2",
+  "started_ms": 1798119021872,
+  "ended_ms": 1798122082181,
+  "collect_s_requested": 3000,
+  "launches": 1208,
+  "scored": 1208,
+  "errors": [],
+  "decisions": {
+    "REJECT": 975,
+    "WATCH": 212,
+    "PAPER_CANDIDATE": 14,
+    "PAPER_PRIORITY": 7
+  },
+  "median_action_latency_ms": 6,
+  "max_action_latency_ms": 221,
+  "stream_stats": {
+    "log_envelopes": 321004,
+    "pump_events": 323426,
+    "matched_events": 95963
+  },
+  "guard": "All launches are scored; only a predeclared subset is RPC-audited later."
+}
